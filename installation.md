@@ -37,6 +37,10 @@ This will get the latest copy of this skin/theme and place it in the right folde
 
 You can now use the skin/theme wherever you want. 
 
+## Installing the Perfect Container
+Ideally you will install this together with the [Invisible Container](https://github.com/2sic/dnn-container-invisible), as it's perfectly designed to stay out of the way, so your design can excel. 
+
+
 ## Configuring a Site to Use this Skin by Default
 1. Go to the **Admin** > **Site Settings** > tab **Basic Settings** > Accordeon **Appearence**
 1. In the dropdown **Site Skin** choose this skin
@@ -46,7 +50,7 @@ You can now use the skin/theme wherever you want.
 ## Result after Installation
 After installing, this is what you should see this in your DNN:
 
-todo: pic
+<img width="100%" src="./assets/screenshot-initial-install.png">
 
 
 ## Installing Build Tools (Node, Gulp, Bower)
@@ -69,4 +73,4 @@ bower install
 
 
 ## Next Step: Customize
-If you got this far, you have a working copy of everything, and now it's time to customize it within minutes to your needs. Continue on [Basic Customization](customization-basic).
+If you got this far, you have a working copy of everything, and now it's time to customize it within minutes to your needs. Continue on [Basic Customization](customize-and-redesign).

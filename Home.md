@@ -4,6 +4,17 @@
 
 This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn.Platform) based on [Bootstrap3 ](http://getbootstrap.com/) and [SASS](http://sass-lang.com/). It allows you to create simple custom designs within minutes and complex designs within a few hours. This is why it's called *instant*. 
 
+## What's in the Package
+1. A clean, best-practices, responsive Bootstrap 3 Skin / Theme
+1. ...based on SASS, with a set of variables-files to customize layouts in minutes
+1. An e-mail encryptor to encrypt mail addresses in the layout
+1. A box-height synchronizer
+1. A SEO-title optimizer
+1. An automatic svg/png integration for responsive logos
+1. Layout footer implementing SEO microformats
+1. Bower configuration for all dependencies
+1. Gulp to process the sass into the resulting CSS
+
 ## Theme Installation
 There are three ways to install the initial package
 
@@ -19,4 +30,7 @@ You can now quickly customize and redesign everything within minutes. Check out 
 ## Creating Awesome Designed Content
 You now have created the layout within minutes or hours, but you're still missing the perfectly designed inner pieces, like tile-lists, content-accordeons, galleries, sliders, blogs and more. Fortunately these are both super-easy to add and use the same mechanisms for design. They can even re-use the variables of your skin, to automatically match look and feel :)
 
-To get the awesome designed content, install [2sxc] and ..
+To get the awesome designed content, install [2sxc] and the default bootstrap3 content-templates. You can then change the SCSS in the content-templates to also point to the `_variables.scss` of this skin, and re-generate all styles for an amazingly fast development workflow.
+
+## Love from Switzerland
+Daniel & Luca

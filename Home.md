@@ -1,4 +1,4 @@
-# Welcome to the Bootstrap3 Instant Theme
+# The Bootstrap3 Instant Theme for DNN
 
 This theme is a layout/skin for the CMS [DNN](https://github.com/dnnsoftware/Dnn.Platform) based on [Bootstrap3 ](http://getbootstrap.com/) and [SASS](http://sass-lang.com/). It allows you to create simple custom designs within minutes and complex designs within a few hours. This is why it's called *instant*. 
 

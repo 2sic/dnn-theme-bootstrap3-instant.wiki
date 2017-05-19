@@ -1,4 +1,4 @@
-<img style="float: right;" src="wiki/assets/b3i-logo.png">
+<img align="right" width="100%" src="wiki/assets/b3i-logo.png">
 
 # The Bootstrap3 Instant Theme for DNN
 

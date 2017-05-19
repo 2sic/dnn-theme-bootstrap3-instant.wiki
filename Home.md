@@ -11,11 +11,10 @@ There are three ways to install the initial package
 
 You can read more about this under [Installation](installation).
 
-## Choosing Between 4 Different Layout Types
-To start you'll usually want to decide if your background will be full-width or more centered. To see the difference you can try our [live demo](http://demo.2sic.net/) - click on the floating gear to the side. Some changes only work if you also hit the green save button (Speichern / neu laden). 
+## Customize and Redesign everything within Minutes
+You can now quickly customize and redesign everything within minutes. Check out the instructions on how to [Customize and Redesign](customize-and-redesign) everything. 
 
-To set this on your layout, just change the CSS-class in the `<body>` tag in the skin.
+## Creating Awesome Designed Content
+You now have created the layout within minutes or hours, but you're still missing the perfectly designed inner pieces, like tile-lists, content-accordeons, galleries, sliders, blogs and more. Fortunately these are both super-easy to add and use the same mechanisms for design. They can even re-use the variables of your skin, to automatically match look and feel :)
 
-## Customizing your Logo and Colors
-
-todo
+To get the awesome designed content, install [2sxc] and ..
